@@ -25,7 +25,7 @@ requirements:
     - pip
   run:
     - python >=${{ python_min }}
-    - easyscience >=2.5.1
+    - easyscience >=3.0
     - numpy
     - scipy
     - scipp
@@ -33,7 +33,7 @@ requirements:
     - matplotlib-base
     - pooch
     - darkdetect
-    - plopp
+    - plopp >=26.9.0
     - ipywidgets
     - ipympl
     - sympy
